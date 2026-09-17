@@ -391,7 +391,7 @@ const importsData = [
   {
     title: "Change Spellqueue Window Time",
     category: "commands",
-    importText: `/console SpellQueueWindow 200`,
+    importText: `/console SpellQueueWindow 100`,
     note: `Default: 400`
   },
   {
