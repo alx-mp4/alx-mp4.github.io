@@ -34,7 +34,7 @@ header { border-bottom: 1px solid var(--rule) }
 .bar { min-height: 72px }
 .brand { font-size: 1.23rem; font-weight: 680; letter-spacing: -.035em; gap: 10px; color: var(--main) }
 .brand img:first-child { width: 34px; height: 34px; border-radius: 7px }
-.brand .version { display: block; height: auto }
+.brand .guide-label { display: block; height: auto }
 header a:hover, .subnav a:hover { color: var(--main); text-decoration: none }
 #chapters, #topics, .tools, #menu { color: var(--muted); font-size: .94rem; font-weight: 500 }
 #chapters { gap: clamp(16px, 2.1vw, 36px) }
@@ -69,8 +69,7 @@ h1 { margin-bottom: 12px; font-size: clamp(2.15rem, 3.4vw, 2.85rem); line-height
   .lead .sections { grid-area: 1 / 2 / span 2; display: grid; margin: 0; border-left: 1px solid var(--rule); padding-left: 30px }
 }
 .home { display: grid; grid-template-columns: 1fr auto; column-gap: 32px; align-items: center; padding-block: clamp(30px, 4.8vh, 58px) }
-.home .changes { font-size: .96rem; margin-top: 13px; max-width: 76ch }
-.changes strong { color: var(--accent); margin-right: .4em }
+.home .shortcuts { font-size: .96rem; margin-top: 13px; max-width: 76ch }
 .home .start { grid-area: 1 / 2 / span 3; color: var(--accent); font-weight: 600 }
 .directory { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px clamp(32px, 4vw, 64px); padding-bottom: 36px }
 .directory section { border-top: 1px solid var(--rule); padding-top: 21px }
@@ -274,7 +273,7 @@ dialog button svg { width: 20px; height: 20px; stroke-width: 2 }
   #menu { display: flex; gap: 4px; margin-left: auto; min-height: 44px; color: var(--main) }
   #menu[aria-expanded="true"] svg { transform: rotate(180deg) }
   .brand { padding-block: 8px }
-  .brand .version { width: 92px }
+  .brand .guide-label { width: 92px }
   #chapters { order: 4; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; padding-block: 4px 16px }
   #menu[aria-expanded="false"]:not([hidden]) + #chapters { display: none }
   #chapters a { height: 40px; border: 0 }
@@ -310,7 +309,7 @@ dialog button svg { width: 20px; height: 20px; stroke-width: 2 }
   .bar { gap: 0 10px }
   .brand { font-size: 1.08rem; gap: 7px }
   .brand img:first-child { width: 29px; height: 29px }
-  .brand .version { width: 80px }
+  .brand .guide-label { width: 80px }
   .tools { gap: 0 }
   .back { width: 28px; height: 36px; justify-content: center }
   .back span { display: none }
@@ -333,7 +332,7 @@ dialog button svg { width: 20px; height: 20px; stroke-width: 2 }
 @media (max-width: 420px) {
   #menu span { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden }
   #menu { min-width: 28px; justify-content: center }
-  .brand .version { width: 74px }
+  .brand .guide-label { width: 74px }
   .cases :is(.yes, .no)::before { display: none }
   .cases :is(td, th) { padding-inline: 4px }
   .cases thead th { font-size: .82rem }
@@ -341,7 +340,7 @@ dialog button svg { width: 20px; height: 20px; stroke-width: 2 }
 @media (max-width: 350px) {
   .bar { gap: 0 5px }
   .brand { gap: 4px }
-  .brand .version { width: 64px }
+  .brand .guide-label { width: 64px }
   #menu svg { width: 14px }
   #menu { font-size: .82rem }
   .sections { gap: 5px 14px; font-size: .88rem }

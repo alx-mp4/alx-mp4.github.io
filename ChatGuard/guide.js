@@ -4,7 +4,7 @@
   const bundled = sheets.length > 0;
   const page = guideIndex.find(entry => location.pathname.replace(/\.html$/, "").endsWith("/" + entry.href.replace(/\.html$/, "")));
   const pageUrl = href => bundled ? "#page-" + href.replace(/\.html$/, "") : href;
-  const sticker = document.querySelector(".brand .version");
+  const sticker = document.querySelector(".brand .guide-label");
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   function updateSticker() {
     const url = sticker.src.split("#")[0];
